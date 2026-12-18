@@ -8,6 +8,8 @@
 [badges/github]: https://raw.githubusercontent.com/gist/cxmeel/0dbc95191f239b631c3874f4ccf114e2/raw/github.svg
 [badges/wally]: https://raw.githubusercontent.com/gist/cxmeel/0dbc95191f239b631c3874f4ccf114e2/raw/wally.svg
 
+**Notice:** Roblox recently released new API that does something very similar to this package. It's not a perfect match, but you may find the native solution is sufficient for you needs. [Check it out.](https://create.roblox.com/docs/reference/engine/classes/SerializationService#SerializeValue)
+
 # rbx-bufferize
 
 [![Get it on Github][badges/github]][bufferize/releases] [![Get it on Wally][badges/wally]][bufferize/wally]
